@@ -10,9 +10,9 @@
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>TokenGeneratorApi</artifactId>
+	<artifactId>TokenGeneratorApiJWT</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>TokenGeneratorApi</name>
+	<name>TokenGeneratorApiJWT</name>
 	<description />
 	<url />
 	<licenses>
