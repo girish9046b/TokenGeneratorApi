@@ -20,7 +20,7 @@ import lombok.Setter;
 public class User {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int id;
+    private Integer id;
 	@Column(name = "username")
 	private String userName;
 	@Column(name = "password")

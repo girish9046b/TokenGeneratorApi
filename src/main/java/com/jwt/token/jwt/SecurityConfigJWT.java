@@ -22,7 +22,7 @@ import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 public class SecurityConfigJWT {
 
 	private JwtFilter jwtFilter;
-	// private CustomUserDetailsService userDetailsService;
+	// private CustomUserDetailsService userDetailsService;	
 
 	// Constructor for injection (Spring automatically injects SecurityConfigJWT
 	// here)

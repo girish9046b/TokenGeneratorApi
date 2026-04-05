@@ -39,7 +39,7 @@ public class JwtFilter extends OncePerRequestFilter {
 		String authorization = httpServletRequest.getHeader("Authorization");
 		String token = null;
 		String userName = null;
-
+		logger.info("..........token authorization......... {}", authorization);
 		if (null != authorization && authorization.startsWith("Bearer ")) {
 			token = authorization.substring(7);
 			userName = jwtUtility.getUsernameFromToken(token);

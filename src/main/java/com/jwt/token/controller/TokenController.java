@@ -37,9 +37,11 @@ public class TokenController {
 	@PostMapping(value = "/register", produces = MediaType.APPLICATION_JSON_VALUE)
 	public ResponseEntity<Object> postUser(@RequestBody User user) {
 		try {
+			logger.info(".........user.getPassword()............ {}", user.getUserName());
 			userService.saveUser(user);
 			return new ResponseEntity<>(user, HttpStatus.CREATED);
 		} catch (Exception e) {
+			e.printStackTrace();
 			return new ResponseEntity<>(e.getMessage(), HttpStatus.CONFLICT);
 		}
 	}
